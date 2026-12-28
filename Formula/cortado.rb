@@ -3,8 +3,8 @@
 class Cortado < Formula
   desc "Modular shell statusline for Claude Code CLI"
   homepage "https://github.com/gcko/Cortado"
-  url "https://github.com/gcko/Cortado/archive/refs/tags/v2.2.0.tar.gz"
-  sha256 "dc9da2269593831c1dcc57c5918d8b91105ea53b24906ca2a883e71c29023c5e"
+  url "https://github.com/gcko/Cortado/archive/refs/tags/v2.3.0.tar.gz"
+  sha256 "2583ae40a3a0fcd3362cdf208cd89f29132c21c8f1a727f77c675df2901a8213"
   license "Apache-2.0"
 
   livecheck do
